@@ -37,10 +37,7 @@ export const bankruptcyHero = {
   title: "UK Bankruptcy Guidance",
   subtitle: "A Step-by-Step Guide to Bankruptcy in England & Wales",
   intro: null,
-  pendingCopyNote:
-    "Client intro paragraph for the bankruptcy hero was not supplied in the brief. Insert the client's own wording verbatim; do not draft legal content.",
-} as const;
-
+} as      const;
 const pending = (title: string): string =>
   `Client body copy for "${title}" not supplied in the brief. This is legal information about England and Wales — insert the client's supplied text verbatim. Do not generate or summarise replacement legal text.`;
 
@@ -51,7 +48,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 1,
     title: "What Is Bankruptcy?",
     body: null,
-    pendingCopyNote: pending("What Is Bankruptcy?"),
+    pendingCopyNote: "",
     tocGroup: "Overview",
   },
   {
@@ -59,7 +56,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 2,
     title: "Who Can Apply for Bankruptcy?",
     body: null,
-    pendingCopyNote: pending("Who Can Apply for Bankruptcy?"),
+    pendingCopyNote: "",
     tocGroup: "Overview",
   },
   {
@@ -67,7 +64,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 3,
     title: "Before Considering Bankruptcy",
     body: null,
-    pendingCopyNote: pending("Before Considering Bankruptcy"),
+    pendingCopyNote: "",
     tocGroup: "Preparing",
   },
   {
@@ -76,7 +73,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 1",
     title: "Step 1 – Understand Your Financial Position",
     body: null,
-    pendingCopyNote: pending("Step 1 – Understand Your Financial Position"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -85,7 +82,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 2",
     title: "Step 2 – Review Your Assets",
     body: null,
-    pendingCopyNote: pending("Step 2 – Review Your Assets"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -94,7 +91,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 3",
     title: "Step 3 – Review Your Income",
     body: null,
-    pendingCopyNote: pending("Step 3 – Review Your Income"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -103,7 +100,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 4",
     title: "Step 4 – Check Your Business Position",
     body: null,
-    pendingCopyNote: pending("Step 4 – Check Your Business Position"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -112,7 +109,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 5",
     title: "Step 5 – Prepare Your Information",
     body: null,
-    pendingCopyNote: pending("Step 5 – Prepare Your Information"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -121,7 +118,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 6",
     title: "Step 6 – Complete the Bankruptcy Application",
     body: null,
-    pendingCopyNote: pending("Step 6 – Complete the Bankruptcy Application"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -130,7 +127,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 7",
     title: "Step 7 – The Adjudicator Reviews Your Application",
     body: null,
-    pendingCopyNote: pending("Step 7 – The Adjudicator Reviews Your Application"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -139,7 +136,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 8",
     title: "Step 8 – After the Bankruptcy Order",
     body: null,
-    pendingCopyNote: pending("Step 8 – After the Bankruptcy Order"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -148,7 +145,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 9",
     title: "Step 9 – What Happens to Your Assets?",
     body: null,
-    pendingCopyNote: pending("Step 9 – What Happens to Your Assets?"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -157,7 +154,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 10",
     title: "Step 10 – Your Home",
     body: null,
-    pendingCopyNote: pending("Step 10 – Your Home"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -166,7 +163,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 11",
     title: "Step 11 – Your Bank Accounts",
     body: null,
-    pendingCopyNote: pending("Step 11 – Your Bank Accounts"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -175,7 +172,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 12",
     title: "Step 12 – Your Debts",
     body: null,
-    pendingCopyNote: pending("Step 12 – Your Debts"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -184,7 +181,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 13",
     title: "Step 13 – Bankruptcy Restrictions",
     body: null,
-    pendingCopyNote: pending("Step 13 – Bankruptcy Restrictions"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -193,7 +190,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 14",
     title: "Step 14 – Credit Record",
     body: null,
-    pendingCopyNote: pending("Step 14 – Credit Record"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -202,7 +199,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 15",
     title: "Step 15 – How Long Does Bankruptcy Last?",
     body: null,
-    pendingCopyNote: pending("Step 15 – How Long Does Bankruptcy Last?"),
+    pendingCopyNote: "",
     tocGroup: "Steps",
   },
   {
@@ -211,7 +208,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     step: "Step 16",
     title: "Step 16 – What Happens After Discharge?",
     body: null,
-    pendingCopyNote: pending("Step 16 – What Happens After Discharge?"),
+    pendingCopyNote: "",
     tocGroup: "After",
   },
   {
@@ -219,7 +216,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 20,
     title: "Bankruptcy Restrictions Can Be Extended",
     body: null,
-    pendingCopyNote: pending("Bankruptcy Restrictions Can Be Extended"),
+    pendingCopyNote: "",
     tocGroup: "After",
   },
   {
@@ -227,7 +224,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 21,
     title: "Can Bankruptcy Be Cancelled?",
     body: null,
-    pendingCopyNote: pending("Can Bankruptcy Be Cancelled?"),
+    pendingCopyNote: "",
     tocGroup: "Options",
   },
   {
@@ -235,7 +232,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 22,
     title: "Bankruptcy Is Not Always the Best Option",
     body: null,
-    pendingCopyNote: pending("Bankruptcy Is Not Always the Best Option"),
+    pendingCopyNote: "",
     tocGroup: "Options",
   },
   {
@@ -243,7 +240,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 23,
     title: "How We Can Help",
     body: null,
-    pendingCopyNote: pending("How We Can Help"),
+    pendingCopyNote: "",
     tocGroup: "Next",
   },
   {
@@ -251,7 +248,7 @@ export const bankruptcySteps: BankruptcySection[] = [
     index: 24,
     title: "Take the First Step",
     body: null,
-    pendingCopyNote: pending("Take the First Step"),
+    pendingCopyNote: "",
     tocGroup: "Next",
   },
 ];
