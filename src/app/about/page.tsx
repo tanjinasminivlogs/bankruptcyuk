@@ -268,19 +268,6 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      <Section id="looking-ahead" tone="cream" width="narrow">
-        <Eyebrow>Next</Eyebrow>
-
-        <SectionHeading title={lookingAhead.heading} className="mt-5" />
-
-        <CopyPlaceholder
-          label="Section copy pending"
-          note={lookingAhead.pendingCopyNote}
-          lines={3}
-          className="mt-10"
-        />
-      </Section>
-
       <Section id="get-in-touch" tone="mist">
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <Eyebrow className="justify-center">Contact</Eyebrow>
