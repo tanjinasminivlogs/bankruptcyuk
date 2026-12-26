@@ -106,7 +106,7 @@ export function PhotoPlaceholder({
             </svg>
 
             <p className="text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-gold/90">
-              {label}
+              {label.replace(/\s*—\s*placeholder/i, "")}
             </p>
           </div>
         )}
