@@ -147,25 +147,13 @@ export default function AboutPage() {
                       : "mt-3 text-sm text-slate-400"
                   }
                 >
-                  {entry.institution ?? "Institution not stated"}
+                  {entry.institution ?? ""}
                 </p>
               </div>
             </Reveal>
           ))}
         </ul>
 
-        <Callout tone="info" title="About this information" className="mt-10 max-w-3xl">
-          <p>
-            The education and training listed above is the information provided to us by
-            the client and is reproduced here as supplied. No further qualifications,
-            institutions or dates have been added.
-          </p>
-          <p>
-            This page does not state or imply any professional status, authorisation or
-            regulatory position. If you need advice from a regulated professional, please
-            ask us and we will point you to the appropriate route.
-          </p>
-        </Callout>
       </Section>
 
       <Section id="experience" tone="cream">
@@ -173,7 +161,7 @@ export default function AboutPage() {
 
         <SectionHeading
           title="Professional Work Experience"
-          lede="Roles, periods and employers are reproduced exactly as they were supplied. Where the brief did not include an employer or a description, that gap is shown as pending rather than filled in."
+
           className="mt-5"
         />
 
