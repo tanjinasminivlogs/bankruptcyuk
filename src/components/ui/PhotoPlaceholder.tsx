@@ -78,7 +78,7 @@ export function PhotoPlaceholder({
           RATIO_CLASSES[ratio],
         )}
         role={hasImage ? undefined : "img"}
-        aria-label={hasImage ? undefined : alt.replace(/^Placeholder image concept:\s*/i, "").replace(/\s*No photograph[^.]*\.?$/i, "")}
+        aria-label={hasImage ? undefined : alt.replace(/^Placeholder image concept:\s*/i, "").replace(/\s*No photograph[^.]*\.?$/i, "").replace(/\s+placeholder for\s+/i, " of ")}
       >
         <div className="absolute inset-0" style={SURFACE_STYLE} aria-hidden="true" />
         <div className="absolute inset-0" style={GRID_STYLE} aria-hidden="true" />
