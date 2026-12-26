@@ -109,15 +109,7 @@ export default function PrivacyPolicyPage() {
           page - such as an IP address in a server log - is handled by our hosting provider as
           a normal part of operating a website.
         </p>
-        <Callout tone="info" title="Details to be confirmed" className="mt-6">
-          <p>
-            The precise cookie and analytics position has not been verified for this build.
-            Before launch the client should confirm whether any analytics or tag management
-            tooling is in use, list any cookies actually set, and complete the required cookie
-            notice. The wording above is a best description of the intended design, not a
-            verified technical audit.
-          </p>
-        </Callout>
+        
       </LegalClause>
 
       <LegalClause id="sharing-your-information" title="Who else sees your information">
