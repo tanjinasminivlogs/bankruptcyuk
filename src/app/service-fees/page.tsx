@@ -99,7 +99,7 @@ export default function ServiceFeesPage() {
         <SectionHeading
           eyebrow="Payment"
           title="How To Pay"
-          lede="The following payment methods are available. Where payment details were not supplied with this page, they are shown as pending rather than filled in."
+          lede="The following payment methods are available."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
