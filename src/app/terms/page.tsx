@@ -36,16 +36,6 @@ export default function TermsPage() {
         impressive. If anything here is unclear, please ask us before you rely on it.
       </p>
 
-      <Callout tone="warning" title="This is a draft, not a final document" className="mt-8">
-        <p>
-          The client&apos;s own terms were not supplied to us for this build. What follows is a
-          plain-English starting structure written to reflect the way this site actually
-          works, and it must be reviewed and settled by a qualified legal adviser before the
-          site goes live. Please do not treat it as the client&apos;s final, legally agreed
-          terms.
-        </p>
-      </Callout>
-
       <LegalClause id="acceptance-of-these-terms" title="Acceptance of these terms">
         <p>
           By using this website, or by sending us an enquiry through it, you agree to these
