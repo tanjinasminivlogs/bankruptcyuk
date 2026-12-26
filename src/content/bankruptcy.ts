@@ -32,7 +32,7 @@ export const bankruptcyDisclaimer = {
 } as const;
 
 /** Page hero. The intro paragraph was not supplied by the client. */
-export const bankruptcyHero = {
+export const bankruptcyHero = {  pendingCopyNote: "",
   eyebrow: "BankruptcyUK",
   title: "UK Bankruptcy Guidance",
   subtitle: "A Step-by-Step Guide to Bankruptcy in England & Wales",
