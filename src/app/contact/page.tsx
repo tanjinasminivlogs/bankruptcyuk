@@ -66,7 +66,7 @@ export default function ContactPage() {
                 columns="sm:grid-cols-2 lg:grid-cols-1"
               />
 
-              <Callout title="About this form">{deliveryNote}</Callout>
+              
             </div>
           </Reveal>
         </div>
