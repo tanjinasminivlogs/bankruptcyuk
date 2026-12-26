@@ -94,4 +94,4 @@ export const secondaryCta = "Book a Consultation";
  * No form delivery mechanism exists yet.
  */
 export const responseNote =
-  "The enquiry form currently has no backend wired up: submission is handled by a server action stub only, so no message is delivered yet. An email delivery or CRM integration must be added, with the recipient confirmed by the client. Field specifications for the additional forms referenced in the brief (Daily Task and Job Form) were not supplied, so those forms cannot be built yet." as const;
+  "";
