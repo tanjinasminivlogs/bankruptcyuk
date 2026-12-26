@@ -120,11 +120,6 @@ export default function BankruptcyPage() {
 
         <BankruptcyGuide />
 
-        <p className="mt-10 max-w-2xl text-sm leading-relaxed text-slate-500">
-          The structure and section titles are final. Each section is marked as
-          pending until the client&apos;s own approved wording is inserted — no
-          replacement legal text has been drafted in its place.
-        </p>
       </Section>
 
       <Section tone="navy" className="pt-14 sm:pt-16 lg:pt-20">
