@@ -159,7 +159,6 @@ export default function HomePage() {
 
         <SectionHeading
           title={homeTimeline.title}
- Where the brief did not include an employer or a description, that gap is shown as pending rather than filled in."
           className="mt-5"
         />
 
