@@ -159,7 +159,7 @@ export default function HomePage() {
 
         <SectionHeading
           title={homeTimeline.title}
-          lede="Roles, periods and organisations are reproduced exactly as they were supplied. Where the brief did not include an employer or a description, that gap is shown as pending rather than filled in."
+ Where the brief did not include an employer or a description, that gap is shown as pending rather than filled in."
           className="mt-5"
         />
 
