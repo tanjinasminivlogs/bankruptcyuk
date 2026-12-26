@@ -44,17 +44,7 @@ export default function PrivacyPolicyPage() {
         contact details at the end of this page.
       </p>
 
-      <Callout tone="info" title="To be confirmed before launch" className="mt-8">
-        <p>
-          The following operational details were not supplied to us and are therefore not
-          stated here: the full identity of the data controller, the identity of the hosting
-          provider, the retention periods that apply to enquiry records, and any registration
-          or notification that may be required. These must be confirmed and added by the
-          client before this page goes live. Nothing has been assumed or filled in on their
-          behalf.
-        </p>
-      </Callout>
-
+      
       <LegalClause id="information-we-collect" title="Information we collect">
         <p>
           This website is a guidance and information site. The only way it collects personal
