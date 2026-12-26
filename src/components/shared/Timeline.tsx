@@ -71,7 +71,7 @@ export function Timeline({ entries = timeline, className }: TimelineProps) {
                   entry.organisation ? "text-slate-600" : "text-slate-400",
                 )}
               >
-                {entry.organisation ?? "Organisation not stated"}
+                {entry.organisation ?? ""}
               </p>
 
               {entry.description ? (
