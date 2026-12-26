@@ -53,15 +53,8 @@ export default function DisclaimerPage() {
         </p>
       </Callout>
 
-      <Callout tone="info" title="Wording still to be confirmed" className="mt-6">
-        <p>
-          Only the &ldquo;Important Information&rdquo; block above was supplied by the client,
-          and it is reproduced exactly as given. The further disclaimers below are a
-          plain-English drafting structure, not approved client wording, and must be reviewed
-          and settled before the site goes live.
-        </p>
-      </Callout>
 
+        
       <LegalClause id="general-information" title="General information only">
         <p>
           This website is published for general information purposes. It is not tailored to your
